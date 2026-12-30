@@ -1,0 +1,14 @@
+body { font-family: system-ui, sans-serif; background: #f2f4f7; margin: 0;
+       display: flex; min-height: 100vh; align-items: center; justify-content: center; }
+.card { background: #fff; padding: 2rem; border-radius: 10px; width: 100%; max-width: 380px;
+        box-shadow: 0 2px 12px rgba(0,0,0,.1); }
+h1 { font-size: 1.3rem; margin-top: 0; }
+label { display: block; margin: 1rem 0 .3rem; font-size: .9rem; }
+input[type=text], input[type=password] { width: 100%; padding: .6rem; box-sizing: border-box;
+        border: 1px solid #bbb; border-radius: 6px; font-size: 1rem; }
+button { margin-top: 1.2rem; width: 100%; padding: .7rem; border: 0; border-radius: 6px;
+         background: #2557d6; color: #fff; font-size: 1rem; cursor: pointer; }
+button.link { background: none; color: #2557d6; text-decoration: underline; margin-top: .5rem; }
+.msg { padding: .6rem .8rem; border-radius: 6px; font-size: .9rem; }
+.msg.error { background: #fdecea; color: #8a1f17; }
+.msg.info { background: #e8f1fd; color: #1a3f8a; }

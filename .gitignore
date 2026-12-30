@@ -1,0 +1,8 @@
+*.zip
+venv/
+.venv/
+__pycache__/
+node_modules/
+
+*.key
+*.db

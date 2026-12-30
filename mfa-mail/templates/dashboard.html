@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Accueil{% endblock %}
+{% block heading %}Bienvenue, {{ username }}{% endblock %}
+{% block content %}
+<p class="msg info">Vous êtes authentifié avec la double authentification.</p>
+<form method="post" action="{{ url_for('logout') }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <button type="submit">Se déconnecter</button>
+</form>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Vérification{% endblock %}
+{% block heading %}Vérification en deux étapes{% endblock %}
+{% block content %}
+<p>Saisissez le code à 6 chiffres reçu par e-mail (valable {{ ttl_minutes }} minutes).</p>
+<form method="post" action="{{ url_for('verify') }}" autocomplete="off">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label for="code">Code de vérification</label>
+  <input id="code" name="code" type="text" inputmode="numeric" pattern="[0-9 ]{6,7}"
+         maxlength="7" autocomplete="one-time-code" required autofocus>
+  <button type="submit">Valider</button>
+</form>
+<form method="post" action="{{ url_for('resend') }}" class="secondary">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <button type="submit" class="link">Renvoyer un code</button>
+</form>
+{% endblock %}
